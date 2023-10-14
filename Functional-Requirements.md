@@ -1,4 +1,4 @@
-# Functional Requirements
+
 This assignment will require you to design a restaurant simulator. A fair bit of the assignment is up to the team
 to design including the implementation as a pure simulation or as a ”restaurant tycoon” game.
 
@@ -9,7 +9,7 @@ to massive processes such as the cooking of food at various workstations and bei
 For the purpose of this assignment we will be dealing primarily with two distinct areas, the floor and the kitchen,
 of the restaurant and how they must communicate.
 
-## Part 1: The Floor
+# Part 1: The Floor
 The floor will be where customers are seated and managed. Here we will have some system for a customer to
 request to be seated and if available given a table, this system mimics a Maitre D showing you to the table.
 Thereafter a waiter will come over and take your order. If the customer is not ready to order they may ask the
@@ -32,7 +32,7 @@ of a list of available options and may ask for specific methods of preparation (
 Seeing as we want to present as a classy establishment we may allow a customer to start a Tab where they will
 only pay for a bill at a later date.
 
-## Part 2: The Kitchen
+# Part 2: The Kitchen
 The kitchen is where most of the chaos and inter operation comes into effect.
 
 An order must be passed by a waiter to the kitchen who will then take orders as they come and start producing
@@ -45,7 +45,7 @@ can be sent to a customer via the waiter.
 Whenever an order is completed the kitchen will notify the waiter that they can come and collect the order to
 take it to the table
 
-## Part 3: Additional Instructions
+# Part 3: Additional Instructions
 Chefs as well as waiters and managers may do rounds and visit tables to ensure that the customer is happy and
 good service has been provided.
 
