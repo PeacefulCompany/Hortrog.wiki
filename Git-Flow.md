@@ -11,5 +11,5 @@ In the unfortunate event that a quick fix needs to be made on demo day when you 
 # Deleting
 Once a feature, hotfix or release branch is merged that branch can and must be safely deleted.
 # Commits
-Commits should be made at the developers discretion but try to only commit when significant change is made, i.e. don't commit every comment. Also as above stated you cannot commit directly to dev or main. Unless you are this narcissist who thinks he is above the rules.
+Commits should be made at the developers discretion but try to only commit when significant change is made, i.e. don't commit every comment. Please use descriptive names for your commit messages. Also as above stated you cannot commit directly to dev or main. Unless you are this narcissist who thinks he is above the rules.
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/e8e340d8-a514-4d0a-afa8-2038b264a0a6)
