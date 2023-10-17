@@ -13,6 +13,11 @@ This will take you to the Extensions view, where you should install the recommen
 
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/b6c4c07f-96eb-49c1-934c-5c97aef1164e)
 
+When you open a `.cpp` file, the `clangd` extension should prompt you to install the language server (if not already installed):
+
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/c75c2304-a5b7-437c-a77f-a0b3799f16de)
+
+
 # Building
 After installing CMake Tools it will prompt you to configure the project, which you should accept:
 
