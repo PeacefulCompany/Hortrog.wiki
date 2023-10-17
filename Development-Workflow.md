@@ -7,3 +7,5 @@ Some overarching points to touch:
 - Smart pointers
 - Variable naming
 - Code formatting (done automagically by `clang-tidy`)
+
+# Unit Testing
