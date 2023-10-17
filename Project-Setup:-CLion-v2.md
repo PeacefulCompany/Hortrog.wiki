@@ -1,1 +1,0 @@
-Start by cloning the repo onto your machine. I found that using CLion built in vcs can lead to some problems with checkout branch so if you use windows GitHub desktop is recommended or use the CLI. From there CLion takes care. I also recommend going to the .git for the file and adding .idea/ to the end to ignore all of the auto generated files made by CLion
