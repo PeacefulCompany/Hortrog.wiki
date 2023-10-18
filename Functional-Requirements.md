@@ -22,6 +22,11 @@ The last point seems a bit reductive; the specification shows signs of several s
 - Restaurant may have a booking system or walk in based service.
 - Waiter will be assigned tables that they will take responsibility for.
 
+Order Activity Diagram
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/81089003/f74ae0a4-d66e-4470-862c-944ca6fd1230)
+
+
+
 Customer expectations need to be managed:
 - Happy customers may end up tipping more
 - Unhappy customers may make a complaint.
