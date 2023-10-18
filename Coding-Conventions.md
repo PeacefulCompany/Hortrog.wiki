@@ -32,6 +32,6 @@ First, some general bits and bobs:
     - Only use a static class function where the function is tightly bound to the class
 - Each class has their own header (.h) and implementation file (.cpp)
     - Header-only classes do not need a corresponding .cpp file
-    - Files are name after the class they implement (e.g. `Burger` is implemented in `Burger.h` and `Burger.cpp`)
+    - Files are named after the class they implement (e.g. `Burger` is implemented in `Burger.h` and `Burger.cpp`)
 
 
