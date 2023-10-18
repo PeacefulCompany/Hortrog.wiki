@@ -5,9 +5,9 @@ To start things off, let's first introduce the three types of smart pointers
 
 All three pointers work the exact same as a normal pointer (i.e. you can use `x->param`), with some key utility methods to access the underlying pointer:
 - `get()` - simple getter (DON'T DELETE THIS POINTER)
-- `exchange()` - returns the pointer, but also clears the member variable on the smart pointer (DO DELETE THIS POINTER)
+- `release()` - returns the pointer, but also clears the member variable on the smart pointer (DO DELETE THIS POINTER)
 
-**NOTE**: `exchange()` is analogous to a `getAndSet(null)` in the COS226 world
+**NOTE**: `release()` is analogous to a `getAndSet(null)` in the COS226 world
 
 ## Quick note on shared pointers
 For the most part, I suspect everyone will be dealing with unique pointers only, so I won't go into detail about how shared and weak pointers work together. Also, `shared_ptr` and `weak_ptr` are an easy "duct-tape" solution to using smart pointers, so don't be tempted to use them to get rid of compiler errors.
@@ -19,7 +19,7 @@ When using pointers, you should always be asking yourself the question "who is r
 A **non-owning pointer** is essentially a reference with extra steps; you know where the object exists in memory, but you are not responsible for cleaning it up. Smart pointers use these concepts in the following way:
 - A smart pointer will take responsibility for creating/deleting an object/pointer (ownership)
 - When you need the raw pointer but don't want to delete it, you can use the `get` method (non-owning pointer)
-- If you need to take control of the raw pointer for your own memory management, you can use the `exchange` method (transfer of ownership)
+- If you need to take control of the raw pointer for your own memory management, you can use the `release` method (transfer of ownership)
 
 **NOTE:** if you try to delete a non-owning pointer, the compiler will not complain, but you'll definitely get a segmentation fault in weird places, since a smart pointer tries to clean up data that's already been cleaned
 
