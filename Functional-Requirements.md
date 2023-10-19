@@ -27,6 +27,10 @@ Order Activity Diagram
 
 Waiter/Table Class diagram (Observer)
 ![Screenshot 2023-10-19 045359](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/135063270/c4a823b6-5300-4669-bba3-cb867f218b77)
+Subject: Table
+ConcreteSubject: Standard, Booth
+Observer: FloorStaff
+ConcreteObserver: Waiter, MaitreD, Manager
 
 Customer expectations need to be managed:
 - Happy customers may end up tipping more
@@ -45,6 +49,10 @@ The restaurant is a ”Build-Your-Own-” restaurant:
 
 Food(Burger) Class diagram (Decorator)
 ![Screenshot 2023-10-19 054700](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/135063270/4a8e2c00-df52-4ca3-b5be-71877441af7b) 
+Component: Burger
+ConcreteComponent: -
+Decorator: Bun, Patty, Filling
+ConcreteDecorator: PlainBun, SesameSeedBun, ChickenPatty, BeefPatty, VegPatty, Sauce, Tomato, Lettuce
 
 # Part 3: Additional Instructions
 - Chefs, waiters and managers may do rounds and visit tables to ensure that the customer is happy and good service has been provided.
