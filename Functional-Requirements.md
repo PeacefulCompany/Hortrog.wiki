@@ -57,6 +57,13 @@ Food(Burger) Class diagram (Decorator)
 # Part 3: Additional Instructions
 - Chefs, waiters and managers may do rounds and visit tables to ensure that the customer is happy and good service has been provided.
 
+# Part 4: Program Flow
+## Customer flow:
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/64808970/3c8a8b43-8564-4d1b-8d8e-946e5040211e)
+## Scene Management:
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/64808970/18f171ba-b024-49cc-a249-fc2014afdf29)
+
+
 # The emergency Room
 If you have not identified enough distinct patterns in the design above you may choose to extend the design such
 that you do. Some ideas include:
