@@ -20,6 +20,6 @@ Additionally, Creating multiple different foods and drinks can be challenging, t
 
 ## Kitchen and waiter Collaboration (incomplete)
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/132266852/815bf18f-d6ee-470e-98f5-6d0cfd19f9eb)
-*The kitchen is the concreteSubject and Waiter is a concreteObserver.
-*The idea behind this is that when food is ready to be delivered, the waiters are notified to collect.
-*This will follow the push strategy; any waiter will take whatever food as been marked as ready and deliver it to a table.
+The kitchen is the concreteSubject and Waiter is a concreteObserver.
+The idea behind this is that when food is ready to be delivered, the waiters are notified to collect.
+This will follow the push strategy; any waiter will take whatever food as been marked as ready and deliver it to a table.
