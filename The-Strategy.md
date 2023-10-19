@@ -14,7 +14,10 @@ We must agree on how we will approach the use of Git. Do we branch per feature? 
 
 In development, we discovered a need to decouple the behavior of the objects from the way they are represented. To this end, we used a Factory Method on data objects that would produce a visual representation of the object. However, we also found that we needed a way to attach additional behavior to Graphic objects (e.g. being clickable or drawing a frame around a sprite). For this reason, we used a Decorator to attach these additional responsibilities on-the-fly, with an option to "un-decorate" a graphic where appropriate.
 
-With this structure, each object in the application that can be drawn to the screen will have a corresponding `Graphic` that will be returned from `createGraphic()`. It's worth noting here that - to appropriately display the object - a wide interface is required between the object and its graphic. 
+With this structure, each object in the application that can be drawn to the screen will have a corresponding `Graphic` that will be returned from `createGraphic()`. It's worth noting here that - to appropriately display the object - a wide interface is required between the object and its graphic.
+
+> [!WARNING]
+> If the classes are left as-is, this would require multiple inheritance. Would this be a good idea, granted we limit it to behavior-only inheritance (i.e. interfaces)? 
 
 # Menu Navigation (incomplete) 
 ![Menu_Command](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/ed7daadd-a31c-44a4-8cf9-facf3fa026c3)
