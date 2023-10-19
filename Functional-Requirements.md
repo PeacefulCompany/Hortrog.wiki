@@ -60,9 +60,12 @@ Food(Burger) Class diagram (Decorator)
 # Part 4: Program Flow
 ## Customer flow:
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/64808970/3c8a8b43-8564-4d1b-8d8e-946e5040211e)
+
 ## Scene Management:
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/64808970/18f171ba-b024-49cc-a249-fc2014afdf29)
 
+## Customer cycle
+[CustomerOrderSequence.pdf](https://github.com/Questionable-Engineering-Decisions/Hortrog/files/13040719/CustomerOrderSequence.pdf)
 
 # The emergency Room
 If you have not identified enough distinct patterns in the design above you may choose to extend the design such
