@@ -14,6 +14,8 @@ When you need to contribute to the project, e.g. developing a new feature:
 1. Create a new branch from the `develop` branch named `feat/xxx`, where `xxx` is a descriptive name of your feature, e.g. `feat/sprite-loader`
 2. Work on this branch, committing as needed.
 3. Once the feature is complete, create a pull request from `feat/xxx` into `develop` (requires 1 approval)
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/4eaf3bb9-81b7-40fc-88b4-1f68d4e28b9f)
+
 
 # Release Branch
 A release branch is a stepping stone between `develop` and `master`, used when we are preparing the project for "deployment:"
@@ -21,16 +23,20 @@ A release branch is a stepping stone between `develop` and `master`, used when w
 2. Commit the final finishing touches required for a demo/deployment.
 3. Once finished, create a pull request into *both* `develop` and  `master` (requires 1 and 2 approvals respectively)
 
+
 When creating a release branch, use the naming convention `release/xxx`, where `xxx` is a short feel-good message to any member of the team. For example
 ```
 release/matilda-is-the-best
 ```
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/9d864a1a-cd2a-4ec9-a771-278524408310)
 
 # Hotfix Branch
 Hotfixes are for when a quick fix needs to be made on demo day when you cannot follow proper due process:
 1. Create a new branch from `master` named `hotfix/xxx`
 2. Commit all fixes and changes to this branch
 3. Once finished, create a pull request into `master` (requires 2 approvals)
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/df31dbb9-1b6c-44a6-8a8c-1677ca3c2e35)
+
 
 # Deleting Branches
 Once a feature, hotfix or release branch is merged that branch can and must be safely deleted.
