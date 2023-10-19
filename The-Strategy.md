@@ -16,5 +16,7 @@ In development, we discovered a need to decouple the behavior of the objects fro
 
 With this structure, each object in the application that can be drawn to the screen will have a corresponding `Graphic` that will be returned from `createGraphic()`. It's worth noting here that - to appropriately display the object - a wide interface is required between the object and its graphic. 
 
-# Menu Navigation 
+# Menu Navigation (incomplete) 
 ![Menu_Command](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/ed7daadd-a31c-44a4-8cf9-facf3fa026c3)
+Furthermore, we need a way to parameterize requests for different actions that need to be performed on different objects in the game, using the Command pattern we can easily encapsulate a request as an object and use it throughout the game loop with the invoker object invoking all the needed commands. 
+
