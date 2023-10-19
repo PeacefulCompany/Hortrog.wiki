@@ -9,7 +9,8 @@ We obviously have to use C++ and the process is pretty stock-standard at this po
 We must agree on how we will approach the use of Git. Do we branch per feature? per person? How do we test? Do we want to use Actions? etc. Additionally we need to be on the same page with Doxygen. What will we document? All functions? or just the "important" ones.
 
 # Rendering
-![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/b59f6977-b638-486f-8404-37d2a8e7090c)
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/c61cea01-0a06-4087-b277-5e8fc831f225)
+
 
 In development we discovered a need to decouple the behaviour of the objects from the way they are represented. To this end, we used a Factory Method on data objects that would produce a visual representation of the object. However, we also found that we needed a way to attach additional behaviour to Graphic objects (e.g. being clickable or drawing a frame around a sprite). For this reason we used a Decorator to attach these additional responsibilities on-the-fly, with an option to "un-decorate" a graphic where appropriate.
 
