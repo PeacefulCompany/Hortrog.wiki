@@ -19,7 +19,7 @@ Furthermore, we need a way to parameterize requests for different actions that n
 Additionally, Creating multiple different foods and drinks can be challenging, thus using the decorator pattern it can be a simple process to attach different order specifications to the food and drinks. 
 
 ## Kitchen and waiter Collaboration (incomplete)
-![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/132266852/f3bdf0fe-0148-4dc0-be51-4e429a428eb4)
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/132266852/815bf18f-d6ee-470e-98f5-6d0cfd19f9eb)
 > The kitchen is the concreteSubject and Waiter is a concreteObserver.
 > The idea behind this is that when food is ready to be delivered, the waiters are notified to collect.
 > This will follow the push strategy; any waiter will take whatever food as been marked as ready and deliver it to a table.
