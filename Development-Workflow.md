@@ -35,6 +35,7 @@ Hotfixes are for when a quick fix needs to be made on demo day when you cannot f
 1. Create a new branch from `master` named `hotfix/xxx`
 2. Commit all fixes and changes to this branch
 3. Once finished, create a pull request into `master` (requires 2 approvals)
+
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/df31dbb9-1b6c-44a6-8a8c-1677ca3c2e35)
 
 
