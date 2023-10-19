@@ -12,10 +12,6 @@ With this structure, each object in the application that can be drawn to the scr
 
 ## Menu Navigation (incomplete) 
 
-## Kitchen Work-flow
-![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/81089003/fc24649b-54e7-4bf0-971f-7196e407b103)
-Activity Diagram
-
 ![Menu_Command](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/ed7daadd-a31c-44a4-8cf9-facf3fa026c3)
 Furthermore, we need a way to parameterize requests for different actions that need to be performed on different objects in the game, using the Command pattern we can easily encapsulate a request as an object and use it throughout the game loop with the invoker object invoking all the needed commands. 
 
@@ -31,3 +27,7 @@ The kitchen is the concreteSubject and Waiter is a concreteObserver.
 The idea behind this is that when food is ready to be delivered, the waiters are notified to collect.
 
 This will follow the push strategy; any waiter will take whatever food as been marked as ready and deliver it to a table.
+
+## Kitchen Work-flow
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/81089003/fc24649b-54e7-4bf0-971f-7196e407b103)
+Activity Diagram
