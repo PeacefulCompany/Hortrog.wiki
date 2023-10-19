@@ -11,11 +11,16 @@ With this structure, each object in the application that can be drawn to the scr
 > If the classes are left as-is, this would require multiple inheritance. Would this be a good idea, granted we limit it to behaviour-only inheritance (i.e. interfaces)? 
 
 ## Menu Navigation (incomplete) 
+
+## Kitchen Work-flow
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/81089003/fc24649b-54e7-4bf0-971f-7196e407b103)
+Activity Diagram
+
 ![Menu_Command](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/ed7daadd-a31c-44a4-8cf9-facf3fa026c3)
 Furthermore, we need a way to parameterize requests for different actions that need to be performed on different objects in the game, using the Command pattern we can easily encapsulate a request as an object and use it throughout the game loop with the invoker object invoking all the needed commands. 
 
 ## Order Decorator for Food and Drinks
-![Food_Order_Decorator](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/4537a327-acf5-4921-83be-abb55fcac78a)
+![Food_Order_Decorator](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/8aaf810a-baf0-4c50-8218-7711c4b36b95)
 Additionally, Creating multiple different foods and drinks can be challenging, thus using the decorator pattern it can be a simple process to attach different order specifications to the food and drinks. 
 
 ## Kitchen and waiter Collaboration (incomplete)
