@@ -25,7 +25,7 @@ The last point seems a bit reductive; the specification shows signs of several s
 Order Activity Diagram
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/81089003/f74ae0a4-d66e-4470-862c-944ca6fd1230)
 
-Waiter/Table Class diagram (Observer design pattern)
+Waiter/Table Class diagram (Observer design pattern) //I wasn't too sure if my structure was ok, please can someone approve then I'll add functions
 ![Screenshot 2023-10-19 045359](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/135063270/c4a823b6-5300-4669-bba3-cb867f218b77)
 
 Customer expectations need to be managed:
