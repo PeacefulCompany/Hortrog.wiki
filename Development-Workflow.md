@@ -42,10 +42,10 @@ Hotfixes are for when a quick fix needs to be made on demo day when you cannot f
 # Deleting Branches
 Once a feature, hotfix or release branch is merged that branch can and must be safely deleted.
 
-![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/93ba1b70-05bb-45e5-b392-dfda3e8a53ae)
-
 
 # Additional Resources
 Below are some more resources on gitflow if you'd like to read more into it:
 - https://leanpub.com/git-flow/read
 - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91372554/93ba1b70-05bb-45e5-b392-dfda3e8a53ae)
