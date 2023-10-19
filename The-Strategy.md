@@ -17,4 +17,4 @@ In development, we discovered a need to decouple the behavior of the objects fro
 With this structure, each object in the application that can be drawn to the screen will have a corresponding `Graphic` that will be returned from `createGraphic()`. It's worth noting here that - to appropriately display the object - a wide interface is required between the object and its graphic. 
 
 # Menu Navigation 
-![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/c61cea01-0a06-4087-b277-5e8fc831f225)
+![Menu_Command](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/ed7daadd-a31c-44a4-8cf9-facf3fa026c3)
