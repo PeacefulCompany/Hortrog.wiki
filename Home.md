@@ -1,6 +1,5 @@
 Welcome to the Hortrog wiki.
-- [Google Drive](https://drive.google.com/drive/folders/1kqlOpNtDqSa6Q7YbnGS_VfnHFKe4dtbe?usp=share_link) (doesn't work or something)
-- [Dropbox](https://www.dropbox.com/scl/fo/j6abyepiiar1ocdoafxja/h?rlkey=0ss77ren3jxoxn6dv080irkp6&dl=0)
+- [Dropbox](https://www.dropbox.com/scl/fo/j6abyepiiar1ocdoafxja/h?rlkey=0ss77ren3jxoxn6dv080irkp6&dl=0) - for non-code resources like VP files, Sprites etc.
 
 
 # Supplementary Material
