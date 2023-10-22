@@ -16,7 +16,8 @@ With this structure, each object in the application that can be drawn to the scr
 Furthermore, we need a way to parameterize requests for different actions that need to be performed on different objects in the game, using the Command pattern we can easily encapsulate a request as an object and use it throughout the game loop with the invoker object invoking all the needed commands. 
 
 ## Order Decorator for Food and Drinks
-![Food_Order_Decorator](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/8aaf810a-baf0-4c50-8218-7711c4b36b95)
+![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/91849806/c88a4d81-35e0-4ea0-85bc-7a8949c1e4a0)
+
 Additionally, Creating multiple different foods and drinks can be challenging, thus using the decorator pattern it can be a simple process to attach different order specifications to the food and drinks. 
 
 ## Kitchen and waiter Collaboration (incomplete)
