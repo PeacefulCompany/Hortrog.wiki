@@ -1,5 +1,6 @@
 Welcome to the Hortrog wiki.
 - [Dropbox](https://www.dropbox.com/scl/fo/j6abyepiiar1ocdoafxja/h?rlkey=0ss77ren3jxoxn6dv080irkp6&dl=0) - for non-code resources like VP files, Sprites etc.
+- [Project Report](https://docs.google.com/document/d/1BQG2WX8L6CEYzWcNe0vgWh3lt2YmM9Rlaa8bVA0vqJQ/edit?usp=sharing) - breakdown of all our patterns and why we have them
 
 
 # Supplementary Material
