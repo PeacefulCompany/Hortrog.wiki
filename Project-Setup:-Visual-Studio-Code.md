@@ -1,3 +1,7 @@
+Firstly, ensure you have the following installed:
+- [CMake](https://cmake.org/) - Check by seeing if you can execute the `cmake` command in your terminal
+- [Doxygen](https://www.doxygen.nl/) - Check by trying to execute `doxygen` (Non-windows) or see if you have the doxywizard executable (Windows)
+
 # Initial Setup
 Firstly, clone the repository:
 
@@ -45,6 +49,11 @@ To run the final executable, press `Shift+F5`. On first use, you will be prompte
 After a while it should build and execute the project and - if all went well - you should be greeted with a window:
 
 ![image](https://github.com/Questionable-Engineering-Decisions/Hortrog/assets/25525445/0c50a73e-7093-4e19-b676-7eda3afaeaaf)
+
+# Contributing
+A couple of things to note:
+1. When you get an unresolved link error when compiling, this is most probably cause it didn't pick up a .cpp file. Just reconfigure the project (as seen above)
+2. When you add any asset files, be sure to rebuild the project (F7 by default). This copies the assets to the right folder before you execute the program
 
 # Testing
 To run unit tests, go the `Testing` tab, where you should see a button to execute all the tests:
