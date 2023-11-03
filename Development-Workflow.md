@@ -42,6 +42,13 @@ Hotfixes are for when a quick fix needs to be made on demo day when you cannot f
 # Deleting Branches
 Once a feature, hotfix or release branch is merged that branch can and must be safely deleted.
 
+# What if I want to get someone's else merged changes
+Say someone merged their changes into a branch after you created a new branch, and you want to access those changes. TO do that, you need to perform a **rebase**, which is essentially you saying "I want my branch to start from a different place". To rebase the branch `my-branch` to the latest changes in `develop`:
+1. Make sure that `develop` is up-to-date on your local machine (through a `git pull`)
+2. With `my-branch` checked out, run `git rebase develop`
+3. Run `git push --force` to update the rebase on GitHub
+
+**NOTE:** While the force push seems scary, it is a requirement *only* when rebasing
 
 # Additional Resources
 Below are some more resources on gitflow if you'd like to read more into it:
